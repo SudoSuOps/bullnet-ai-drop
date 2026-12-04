@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     images: [{ url: '/og.png', width: 1200, height: 630, alt: 'BullNet' }],
   },
-  twitter: { card: 'summary_large_image', site: '@bullnetai', title: 'BullNet | Private AI Offices, Built to Suit', description: DESCRIPTION, images: ['/og.png'] },
+  twitter: { card: 'summary_large_image', site: '@doesitpencil', title: 'BullNet | Private AI Offices, Built to Suit', description: DESCRIPTION, images: ['/og.png'] },
 };
 
 export const viewport: Viewport = { themeColor: '#0B0F14', colorScheme: 'dark' };

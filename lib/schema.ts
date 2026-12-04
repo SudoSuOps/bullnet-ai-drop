@@ -23,7 +23,7 @@ export const structuredData = {
       email: 'build@bullnet.ai',
       telephone: '+1-561-532-7120',
       address: { '@type': 'PostalAddress', addressLocality: 'Jupiter', addressRegion: 'FL', addressCountry: 'US' },
-      sameAs: ['https://x.com/bullnetai'],
+      sameAs: ['https://x.com/doesitpencil'],
       contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: 'build@bullnet.ai', telephone: '+1-561-532-7120' },
       knowsAbout: [
         'Private AI office',

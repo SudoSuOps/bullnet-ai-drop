@@ -11,7 +11,7 @@ Nothing below is done by the code in this repository. Each item needs a named ow
 - [ ] "Designed as a separate workspace per client" and the Hive separation wording: confirm the actual separation design
 - [ ] Agent roster: the system explorer and the contractor example still list different agents. Replace both once the roster is defined
 - [ ] Authorized founder photograph (the page shows a reserved frame)
-- [x] Public contact details: build@bullnet.ai, 561.532.7120, @bullnetai on X (added 2026-11-13)
+- [x] Public contact details: build@bullnet.ai, 561.532.7120, @doesitpencil on X (added 2026-11-13)
 
 ## Legal review
 - [ ] Footer disclosures: not a brokerage, fund, placement agent or investment adviser

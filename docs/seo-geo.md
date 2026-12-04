@@ -63,7 +63,7 @@ Others already publishing in this space include Lobby CRE, StackAI, CRE Autopilo
 
 AI assistants learn about a company mostly from other sites. In rough priority:
 
-1. Consistent profiles using the same one-sentence description: X (@bullnetai), LinkedIn company page, founder LinkedIn, Crunchbase. Add each URL to `sameAs` in `lib/schema.ts`.
+1. Consistent profiles using the same one-sentence description: X (@doesitpencil), LinkedIn company page, founder LinkedIn, Crunchbase. Add each URL to `sameAs` in `lib/schema.ts`.
 2. Founder-authored articles with real substance: for example a worked method for checking AI underwriting arithmetic, published on the site and on LinkedIn.
 3. Trade coverage and podcasts in CRE and family office media.
 4. Answers in communities where the audience asks questions.
